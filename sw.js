@@ -1,7 +1,7 @@
 // 沒網路也能開。照坐火車逛逛的 sw.js：同網域先連網、失敗才用快取。
 // 多做一件事：小助理很小，安裝時就把全部檔案存好，不用另外按「下載到手機」。
-const VERSION = '6d68420fe0cb';
-const FILES = ["./","app.js","icons/icon-180.png","icons/icon-192.png","icons/icon-512.png","icons/icon-maskable-512.png","install.js","manifest.webmanifest","style.css","xiaozhuli-skill.zip"];
+const VERSION = '8291492358b0';
+const FILES = ["./","THIRD-PARTY.txt","app.js","icons/icon-180.png","icons/icon-192.png","icons/icon-512.png","icons/icon-maskable-512.png","install.js","manifest.webmanifest","style.css","xiaozhuli-skill.zip"];
 const PREFIX = 'xiaozhuli-';
 const SCOPE = ':' + new URL(self.registration.scope).pathname;
 const CACHE = PREFIX + VERSION + SCOPE;
